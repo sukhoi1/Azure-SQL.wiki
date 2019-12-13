@@ -1,1 +1,1 @@
-https://techcommunity.microsoft.com/t5/DataCAT/CPU-and-Memory-Allocation-on-Azure-SQL-Database-Managed-Instance/ba-p/305508
+https://dba.stackexchange.com/questions/20973/quick-look-at-how-much-ram-is-allocated-to-sql-server
